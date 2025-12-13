@@ -24,6 +24,7 @@ Perintah	Deskripsi	Contoh Penggunaan
 !ping	Perintah sederhana untuk menguji respons bot.	!ping
 !menu	Menampilkan daftar lengkap perintah bot yang tersedia.	!menu
 !ai	Menanyakan pertanyaan ke AI (membutuhkan argumen).	!ai siapa presiden indonesia
+
 🛠️ Detail Teknis
 
     Bahasa Pemrograman: JavaScript (Node.js)
